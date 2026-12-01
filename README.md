@@ -6,13 +6,15 @@
 
 <p align="center">
   <picture>
-    <img width="300" alt="logo" src="https://github.com/user-attachments/assets/64a817b7-9448-4a1b-819d-406a60f9f48b" />
+    <img width="300"  alt="logo" src="https://github.com/user-attachments/assets/2f1c95bc-2a58-4612-894c-96eb8d89f5b6" />
+
 
   </picture>
 </p>
 <h3 align="center">Simple, self-hostable, low latency feature flagging system</h3>
 <br/>
-<a href="">
+<a href="https://youtu.be/0bmvsADq3j8">
+<img width="1800" alt="Demo Video" src="https://github.com/user-attachments/assets/befa7174-563a-4d7a-8d18-2ab150834f8b" />
 
 </a>
 

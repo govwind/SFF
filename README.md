@@ -28,7 +28,9 @@ A feature flagging system made from the ground up to be performant, easy to modi
 
 
 
-## Architecture
+## Architecture and stack
+<img width="800" alt="sff_architecture" src="https://github.com/user-attachments/assets/bc5b0d99-30d1-46ba-b21d-dfedc842fe33" />
+
 
 | Layer | Technology |
 |-------|------------|

@@ -1,0 +1,35 @@
+services:
+  frontend:
+      build:
+        context: ./frontend
+      container_name: ssf-frontend
+      ports:
+        - "3000:3000"
+      depends_on:
+        - app
+      restart: unless-stopped
+  app:
+    build: .
+    container_name: ssf-backend
+    ports:
+      - "3001:3000"
+    environment:
+      ADMIN_TOKEN: "change-super-secret-admin-token" # ${USE_ENV_VARIABLE}
+      DB_PATH: "/app/data/data.db"
+      REDIS_ADDR: "redis:6379"
+    volumes:
+      - ./data:/app/data
+    depends_on:
+      - redis
+    restart: unless-stopped
+
+  redis:
+    image: redis:7-alpine
+    container_name: ssf-backend-redis
+    volumes:
+      - redis_data:/data
+    command: redis-server --appendonly yes
+    restart: unless-stopped
+
+volumes:
+  redis_data:
